@@ -1,7 +1,11 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: Arial, sans-serif;
-  background: #fd00d3;
-  color: rgb(245, 162, 238);
+  background: #f5f5f5;
+  color: #1f2937;
   max-width: 960px;
   margin: 0 auto;
   padding: 24px;
@@ -14,10 +18,12 @@ body {
 }
 
 .cartao {
-  background: rgb(96, 118, 128);
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
   border-radius: 12px;
   padding: 16px;
   width: 200px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
 }
 
 .cartao img {
