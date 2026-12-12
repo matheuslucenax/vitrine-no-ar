@@ -34,7 +34,7 @@ function mostrarProdutos(produtos) {
 }
 
 function buscarProdutos() {
-  fetch('https://fakestoreapi.com/products')
+  fetch('https://vitrine-no-ar-six.vercel.app/api/produtos')
     .then(function (resposta) {
       if (!resposta.ok) {
         throw new Error('Erro HTTP: ' + resposta.status);
