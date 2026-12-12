@@ -3,7 +3,7 @@ const produtos = [
     id: 1,
     title: 'Caneca do programador',
     price: 39.9,
-    image: 'https://www.amazon.com.br/Caneca-Preta-Programador-Estilo-decora%C3%A7%C3%A3o/dp/B0B8BQM13L'
+    image: 'https://m.media-amazon.com/images/I/61DK45V1X1L.jpg'
   },
   {
     id: 2,
