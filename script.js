@@ -8,13 +8,15 @@ const formatadorPreco = new Intl.NumberFormat('pt-BR', {
 
 function mostrarProdutos(produtos) {
   aviso.textContent = '';
+  aviso.className = '';
   lista.textContent = '';
 
   const fragmento = document.createDocumentFragment();
 
-  produtos.forEach(function (produto) {
+  produtos.forEach(function (produto, indice) {
     const cartao = document.createElement('div');
     cartao.className = 'cartao';
+    cartao.style.setProperty('--delay', (indice * 60) + 'ms');
 
     const imagem = document.createElement('img');
     imagem.src = produto.image;
@@ -44,6 +46,7 @@ function buscarProdutos() {
     .then(mostrarProdutos)
     .catch(function (erro) {
       console.error('Falha ao carregar produtos:', erro);
+      aviso.className = 'erro';
       aviso.textContent = 'Não foi possível carregar os produtos. Tente novamente mais tarde.';
     });
 }
