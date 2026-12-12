@@ -3,23 +3,220 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vitrine no ar</title>
+  <title>Vitrine no ar — Loja Oficial</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="hero">
-    <span class="selo">Novidades em tempo real</span>
-    <h1>Vitrine no ar</h1>
-    <p class="subtitulo">Envie seus produtos para a vitrine!</p>
+  <div class="barra-anuncio">
+    <div class="container barra-anuncio-conteudo">
+      <span><strong>Frete grátis</strong> para todo o Brasil</span>
+      <span class="separador">•</span>
+      <span><strong>10% OFF</strong> na primeira compra com o cupom <strong>PRIMEIRA10</strong></span>
+      <span class="separador ocultar-mobile">•</span>
+      <span class="ocultar-mobile">Parcele em até <strong>6x sem juros</strong></span>
+    </div>
+  </div>
+
+  <header class="topo">
+    <div class="container topo-conteudo">
+      <a href="#inicio" class="marca">
+        <span class="marca-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+        </span>
+        <span class="marca-nome">Vitrine no ar</span>
+      </a>
+
+      <div class="busca-wrapper">
+        <svg class="busca-icone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+        <input id="busca" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
+      </div>
+
+      <button id="btn-abrir-carrinho" class="btn-carrinho" type="button" aria-label="Abrir carrinho de compras">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="8" cy="21" r="1"></circle>
+          <circle cx="19" cy="21" r="1"></circle>
+          <path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"></path>
+        </svg>
+        <span class="btn-carrinho-texto">Carrinho</span>
+        <span id="contador-carrinho" class="contador-carrinho">0</span>
+      </button>
+    </div>
   </header>
 
-  <main>
-    <p id="aviso" class="carregando">Carregando produtos...</p>
-    <div id="lista"></div>
+  <main id="inicio" class="container">
+    <section class="hero">
+      <div class="hero-texto">
+        <span class="selo">Oferta de boas-vindas</span>
+        <h1>Produtos feitos para quem vive código e estilo</h1>
+        <p class="subtitulo">Qualidade selecionada, entrega garantida e <strong>frete grátis para todo o Brasil</strong> em qualquer pedido.</p>
+        <div class="hero-acoes">
+          <a href="#catalogo" class="btn-primario">Ver produtos</a>
+          <button id="btn-copiar-cupom" class="btn-cupom-hero" type="button">
+            <span>Cupom: <strong>PRIMEIRA10</strong></span>
+            <span class="cupom-dica">10% OFF • Copiar</span>
+          </button>
+        </div>
+      </div>
+      <div class="hero-destaque">
+        <div class="card-promo">
+          <span class="card-promo-tag">Primeira compra</span>
+          <strong class="card-promo-valor">10% OFF</strong>
+          <p>Use o código <strong>PRIMEIRA10</strong> no carrinho e ganhe desconto imediato.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="beneficios" aria-label="Vantagens da loja">
+      <div class="beneficio">
+        <span class="beneficio-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"></path>
+            <path d="M15 18H9"></path>
+            <path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"></path>
+            <circle cx="17" cy="18" r="2"></circle>
+            <circle cx="7" cy="18" r="2"></circle>
+          </svg>
+        </span>
+        <div>
+          <strong>Frete grátis</strong>
+          <span>Para todo o Brasil</span>
+        </div>
+      </div>
+      <div class="beneficio">
+        <span class="beneficio-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82Z"></path>
+            <line x1="7" y1="7" x2="7.01" y2="7"></line>
+          </svg>
+        </span>
+        <div>
+          <strong>10% OFF na 1ª compra</strong>
+          <span>Cupom PRIMEIRA10</span>
+        </div>
+      </div>
+      <div class="beneficio">
+        <span class="beneficio-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>Compra segura</strong>
+          <span>Ambiente 100% protegido</span>
+        </div>
+      </div>
+      <div class="beneficio">
+        <span class="beneficio-icone" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path>
+            <path d="M3 3v5h5"></path>
+          </svg>
+        </span>
+        <div>
+          <strong>Troca fácil</strong>
+          <span>Até 30 dias após entrega</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalogo" class="catalogo">
+      <div class="catalogo-topo">
+        <div>
+          <h2>Produtos em destaque</h2>
+          <p id="contagem-produtos" class="catalogo-contagem">Carregando catálogo...</p>
+        </div>
+        <div class="catalogo-controles">
+          <select id="ordenacao" aria-label="Ordenar produtos">
+            <option value="relevancia">Mais relevantes</option>
+            <option value="menor-preco">Menor preço</option>
+            <option value="maior-preco">Maior preço</option>
+            <option value="nome-az">Nome (A–Z)</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="aviso" class="carregando">Carregando produtos...</p>
+      <div id="lista"></div>
+    </section>
   </main>
+
+  <footer class="rodape">
+    <div class="container rodape-conteudo">
+      <div>
+        <strong class="rodape-marca">Vitrine no ar</strong>
+        <p>Sua loja de produtos selecionados com frete grátis para todo o Brasil.</p>
+      </div>
+      <div class="rodape-info">
+        <span>Atendimento: segunda a sexta, 9h às 18h</span>
+        <span>© 2026 Vitrine no ar. Todos os direitos reservados.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="overlay-carrinho" class="overlay-carrinho" hidden></div>
+
+  <aside id="gaveta-carrinho" class="gaveta-carrinho" aria-label="Carrinho de compras" aria-hidden="true">
+    <div class="gaveta-topo">
+      <div>
+        <h2>Seu carrinho</h2>
+        <span id="subtitulo-carrinho" class="gaveta-subtitulo">0 itens</span>
+      </div>
+      <button id="btn-fechar-carrinho" class="btn-icone" type="button" aria-label="Fechar carrinho">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="gaveta-faixa-frete">
+      Você ganhou <strong>frete grátis</strong> para todo o Brasil!
+    </div>
+
+    <div id="itens-carrinho" class="itens-carrinho"></div>
+
+    <div class="gaveta-rodape">
+      <form id="form-cupom" class="form-cupom">
+        <input id="input-cupom" type="text" placeholder="Cupom (ex: PRIMEIRA10)" autocomplete="off">
+        <button type="submit" class="btn-secundario">Aplicar</button>
+      </form>
+      <p id="status-cupom" class="status-cupom"></p>
+
+      <div class="resumo-linha">
+        <span>Subtotal</span>
+        <span id="resumo-subtotal">R$ 0,00</span>
+      </div>
+      <div id="linha-desconto" class="resumo-linha desconto" hidden>
+        <span>Desconto (PRIMEIRA10)</span>
+        <span id="resumo-desconto">-R$ 0,00</span>
+      </div>
+      <div class="resumo-linha frete">
+        <span>Frete</span>
+        <span class="texto-gratis">Grátis</span>
+      </div>
+      <div class="resumo-linha total">
+        <span>Total</span>
+        <span id="resumo-total">R$ 0,00</span>
+      </div>
+
+      <button id="btn-finalizar" class="btn-primario btn-full" type="button" disabled>
+        Finalizar compra
+      </button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
   <script src="script.js"></script>
 </body>
